@@ -1,0 +1,87 @@
+.requirements {
+  background: var(--dark-surface);
+  padding: 100px 0;
+}
+
+.requirements__header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.requirements__header .section-subtitle { margin: 0 auto; }
+
+.requirements__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto 32px;
+}
+
+.req-box {
+  background: var(--dark-card);
+  border: 1px solid var(--dark-border);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+}
+
+.req-box__title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--dark-border);
+}
+
+.req-list { display: flex; flex-direction: column; gap: 14px; }
+.req-list__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+.req-list__icon { font-size: 1.2rem; flex-shrink: 0; }
+
+.req-conditions { display: flex; flex-direction: column; gap: 16px; }
+.req-condition {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.req-condition__icon { font-size: 1.2rem; flex-shrink: 0; margin-top: 2px; }
+.req-condition__label {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 2px;
+}
+.req-condition__value {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.requirements__note {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: rgba(26,111,219,0.08);
+  border: 1px solid rgba(26,111,219,0.2);
+  border-radius: var(--radius-md);
+  padding: 18px 24px;
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 0.9rem;
+}
+.requirements__note span { font-size: 1.4rem; flex-shrink: 0; }
+.requirements__note p { color: var(--text-secondary); line-height: 1.5; }
+
+@media (max-width: 640px) {
+  .requirements__grid { grid-template-columns: 1fr; }
+  .req-box { padding: 24px; }
+  .requirements { padding: 70px 0; }
+}

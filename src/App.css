@@ -1,0 +1,8 @@
+/* App-level layout — global styles are in index.css */
+#root {
+  min-height: 100vh;
+}
+
+main {
+  position: relative;
+}

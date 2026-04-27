@@ -1,0 +1,97 @@
+.cta-final {
+  position: relative;
+  background: var(--dark-bg);
+  padding: 120px 0;
+  overflow: hidden;
+  text-align: center;
+}
+
+.cta-final__bg-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(26,111,219,0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.cta-final__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.cta-final__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,184,0,0.12);
+  border: 1px solid rgba(255,184,0,0.3);
+  color: #FFB800;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  border-radius: 100px;
+}
+
+.cta-final__title {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  line-height: 1.1;
+}
+.cta-final__title span {
+  background: linear-gradient(135deg, #1A6FDB, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.cta-final__subtitle {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  max-width: 520px;
+  line-height: 1.7;
+}
+
+.cta-final__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: #25d366;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 800;
+  padding: 20px 44px;
+  border-radius: var(--radius-lg);
+  transition: var(--transition);
+  box-shadow: 0 8px 40px rgba(37,211,102,0.4);
+  margin-top: 8px;
+}
+.cta-final__btn:hover {
+  background: #1ebe59;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 16px 56px rgba(37,211,102,0.55);
+}
+
+.cta-final__trust {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+@media (max-width: 480px) {
+  .cta-final { padding: 80px 0; }
+  .cta-final__btn { font-size: 1rem; padding: 16px 28px; }
+  .cta-final__trust { flex-direction: column; gap: 6px; }
+  .cta-final__trust span:nth-child(even) { display: none; }
+}

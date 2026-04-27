@@ -1,0 +1,95 @@
+.benefits {
+  position: relative;
+  background: var(--dark-bg);
+  padding: 100px 0;
+  overflow: hidden;
+}
+
+.benefits__bg-accent {
+  position: absolute;
+  bottom: -200px;
+  left: -200px;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(26,111,219,0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.benefits__header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.benefits__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.benefit-card {
+  background: var(--dark-card);
+  border: 1px solid var(--dark-border);
+  border-radius: var(--radius-lg);
+  padding: 32px 24px;
+  text-align: center;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.benefit-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--accent-color, var(--blue-primary));
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+  transform-origin: left;
+}
+
+.benefit-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255,255,255,0.12);
+  box-shadow: var(--shadow-card);
+}
+.benefit-card:hover::before { transform: scaleX(1); }
+
+.benefit-card__icon {
+  width: 64px;
+  height: 64px;
+  background: rgba(255,255,255,0.05);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 2rem;
+  transition: var(--transition);
+  border: 1px solid rgba(255,255,255,0.07);
+}
+.benefit-card:hover .benefit-card__icon {
+  background: rgba(26,111,219,0.12);
+  border-color: rgba(26,111,219,0.25);
+}
+
+.benefit-card__title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.benefit-card__desc {
+  font-size: 0.87rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .benefits__grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .benefits__grid { grid-template-columns: 1fr; }
+  .benefits { padding: 70px 0; }
+}
